@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gurukrupa Furniture & Plywood</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f5f5;
+overflow-x:hidden;
+}
+
+/* Animated Background */
+
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(-45deg,#8B4513,#A0522D,#D2691E,#5C4033);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+z-index:-2;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* Floating circles */
+
+.circle{
+position:absolute;
+border-radius:50%;
+background:rgba(255,255,255,0.1);
+animation:float 12s infinite linear;
+}
+
+.circle:nth-child(1){
+width:100px;
+height:100px;
+left:10%;
+top:20%;
+}
+
+.circle:nth-child(2){
+width:150px;
+height:150px;
+right:15%;
+top:60%;
+animation-duration:18s;
+}
+
+.circle:nth-child(3){
+width:70px;
+height:70px;
+left:70%;
+top:10%;
+animation-duration:15s;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0px) rotate(0deg);
+}
+100%{
+transform:translateY(-1000px) rotate(360deg);
+}
+}
+
+header{
+padding:25px;
+text-align:center;
+color:white;
+}
+
+header h1{
+font-size:45px;
+}
+
+header p{
+font-size:20px;
+}
+
+.hero{
+
+padding:80px 20px;
+text-align:center;
+color:white;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+max-width:800px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:white;
+color:#8B4513;
+text-decoration:none;
+font-weight:bold;
+border-radius:40px;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+.section{
+padding:60px 10%;
+background:white;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:40px;
+color:#8B4513;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#fff8f2;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+transition:.4s;
+text-align:center;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.contact{
+background:#5C4033;
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+.contact h2{
+margin-bottom:20px;
+}
+
+.contact p{
+font-size:18px;
+margin:10px;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<header>
+
+<h1>Gurukrupa Furniture & Plywood</h1>
+
+<p>Quality Furniture | Premium Plywood | Interior Solutions</p>
+
+</header>
+
+<section class="hero">
+
+<h2>Welcome to Gurukrupa Furniture & Plywood</h2>
+
+<p>
+
+We provide high-quality furniture, premium plywood, laminates, modular furniture,
+wooden interiors, and customized furniture solutions at affordable prices.
+
+</p>
+
+<a href="#contact" class="btn">Contact Us</a>
+
+</section>
+
+<section class="section">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🪑 Home Furniture</h3>
+<p>Sofa, Bed, Dining Table, Wardrobe, TV Unit and more.</p>
+</div>
+
+<div class="card">
+<h3>🪵 Premium Plywood</h3>
+<p>Best quality plywood, laminates and decorative sheets.</p>
+</div>
+
+<div class="card">
+<h3>🏠 Modular Interior</h3>
+<p>Kitchen, Bedroom, Office Furniture and Custom Designs.</p>
+</div>
+
+<div class="card">
+<h3>🛠 Custom Furniture</h3>
+<p>Furniture made according to your requirements.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Information</h2>
+
+<p><strong>Owner:</strong> Prem Sorte</p>
+
+<p><strong>Mobile:</strong> +91 9850361671</p>
+
+<p><strong>Business:</strong> Gurukrupa Furniture & Plywood</p>
+
+<a class="btn" href="tel:+919850361671">Call Now</a>
+
+<br><br>
+
+<a class="btn" href="https://wa.me/919850361671" target="_blank">WhatsApp</a>
+
+</section>
+
+<footer>
+
+© 2026 Gurukrupa Furniture & Plywood | All Rights Reserved
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/919850361671"
+target="_blank">
+WhatsApp
+</a>
+
+</body>
+</html>
